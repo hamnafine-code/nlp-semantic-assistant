@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/checkpoints/
+outputs/*.model
+outputs/*.bin
+outputs/lora_adapter/*.safetensors
+*.gguf
+.ipynb_checkpoints/
+.DS_Store

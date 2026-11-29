@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+nltk
+gensim
+top2vec
+torch
+transformers
+datasets
+trl
+peft
+accelerate
+bitsandbytes
+unsloth
